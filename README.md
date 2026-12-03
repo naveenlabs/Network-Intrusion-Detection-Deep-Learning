@@ -7,6 +7,7 @@
 [![Status: Complete](https://img.shields.io/badge/Status-Complete-brightgreen?style=for-the-badge)]()
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 [![Module](https://img.shields.io/badge/CM3015-Machine%20Learning%20%26%20Neural%20Networks-16a34a?style=for-the-badge)]()
+[![Assessment](https://img.shields.io/badge/Assessment-Final-16a34a?style=for-the-badge)]()
 
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)]()
 [![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)]()
@@ -195,5 +196,6 @@ Released under the [MIT License](LICENSE).
 
 <div align="center">
 <br/>
-<sub>Built for <b>CM3015 Machine Learning and Neural Networks</b> · BSc Computer Science, University of London</sub>
+<sub>Built for <b>CM3015 Machine Learning and Neural Networks</b> (final) · BSc Computer Science, University of London</sub><br/>
+<sub>The midterm for this module → <a href="https://github.com/naveenlabs/Machine-Learning-Comparative-Analysis">Machine Learning Comparative Analysis</a></sub>
 </div>
