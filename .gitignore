@@ -216,3 +216,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# CIC-IDS2017 dataset (717 MB): download separately, never commit
+cicids2017_cleaned.csv
+Data/*.csv

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="1280" height="420" viewBox="0 0 1280 420">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#030712"/><stop offset="1" stop-color="#06140d"/></linearGradient>
+<linearGradient id="tt" x1="0" x2="1"><stop offset="0" stop-color="#4ade80"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+<radialGradient id="gl" cx=".25" cy=".35" r=".6"><stop offset="0" stop-color="#22c55e" stop-opacity=".16"/><stop offset="1" stop-color="#22c55e" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#22c55e" stroke-opacity=".06"/></pattern>
+<clipPath id="r"><rect width="1280" height="420" rx="20"/></clipPath>
+</defs>
+<style>
+text{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.ln text{font-family:"JetBrains Mono","SF Mono",Menlo,Consolas,"Liberation Mono",monospace;font-size:15.5px;white-space:pre}
+.ln{opacity:0;animation:show 11s infinite}
+.ty{clip-path:inset(0 100% 0 0);animation:type 11s infinite steps(30,end)}
+@keyframes show{0%{opacity:0}.5%,86%{opacity:1}90%,100%{opacity:0}}
+@keyframes type{0%{clip-path:inset(0 100% 0 0)}5.5%,100%{clip-path:inset(0 0 0 0)}}
+.cur{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+.scan{animation:scan 3.2s linear infinite}@keyframes scan{from{transform:translateY(0)}to{transform:translateY(282px)}}
+</style>
+<g clip-path="url(#r)">
+<rect width="1280" height="420" fill="url(#bg)"/><rect width="1280" height="420" fill="url(#grid)"/><rect width="1280" height="420" fill="url(#gl)"/>
+<text x="64" y="92" font-size="14" font-weight="700" letter-spacing="5" fill="#4ade80">CM3015 · DEEP LEARNING · CYBERSECURITY</text>
+<text x="60" y="166" font-size="62" font-weight="800" fill="#f1f5f9" letter-spacing="-1">Network Intrusion</text>
+<text x="60" y="234" font-size="62" font-weight="800" fill="url(#tt)" letter-spacing="-1">Detection</text>
+<text x="64" y="276" font-size="18" fill="#94a3b8">A deep neural network that flags malicious traffic</text>
+<text x="64" y="300" font-size="18" fill="#94a3b8">across 2.5 million CIC-IDS2017 network flows.</text>
+<g font-size="13.5" font-weight="600">
+<rect x="64" y="318" width="96" height="30" rx="15" fill="#052e16" stroke="#166534"/><text x="80" y="338" fill="#86efac">TensorFlow</text>
+<rect x="168" y="318" width="76" height="30" rx="15" fill="#052e16" stroke="#166534"/><text x="184" y="338" fill="#86efac">Keras</text>
+<rect x="252" y="318" width="120" height="30" rx="15" fill="#052e16" stroke="#166534"/><text x="268" y="338" fill="#86efac">CIC-IDS2017</text>
+</g>
+<rect x="676" y="40" width="560" height="320" rx="14" fill="#020617" stroke="#1e293b"/>
+<rect x="676" y="40" width="560" height="34" rx="14" fill="#0f172a"/><rect x="676" y="60" width="560" height="14" fill="#0f172a"/>
+<circle cx="698" cy="57" r="6" fill="#f43f5e"/><circle cx="718" cy="57" r="6" fill="#f59e0b"/><circle cx="738" cy="57" r="6" fill="#22c55e"/>
+<text x="956" y="62" text-anchor="middle" font-size="12.5" fill="#64748b" font-family='"JetBrains Mono","SF Mono",Menlo,Consolas,"Liberation Mono",monospace'>ids-console — champion model</text>
+<rect class="scan" x="677" y="74" width="558" height="2" fill="#22c55e" opacity=".12"/>
+<g class="ln" style="animation-delay:0.35s"><text x="706" y="128" fill="#22c55e">$ </text><text class="ty" x="728" y="128" fill="#e2e8f0" style="animation-delay:0.35s">python ids.py --data cicids2017_cleaned.csv</text></g><g class="ln" style="animation-delay:1.2s"><text x="706" y="155" fill="#475569">› </text><text class="ty" x="728" y="155" fill="#94a3b8" style="animation-delay:1.2s">loaded 2,520,751 flows · 52 features</text></g><g class="ln" style="animation-delay:2.05s"><text x="706" y="182" fill="#475569">› </text><text class="ty" x="728" y="182" fill="#94a3b8" style="animation-delay:2.05s">split 70 / 15 / 15 stratified · attacks 16.89%</text></g><g class="ln" style="animation-delay:2.9s"><text x="706" y="209" fill="#475569">› </text><text class="ty" x="728" y="209" fill="#94a3b8" style="animation-delay:2.9s">model  Dense 128 → 64 → 1 · 46 epochs</text></g><g class="ln" style="animation-delay:3.75s"><text x="706" y="236" fill="#475569">› </text><text class="ty" x="728" y="236" fill="#94a3b8" style="animation-delay:3.75s">scanning 378,113 unseen flows ...</text></g><g class="ln" style="animation-delay:4.6s"><text x="706" y="263" fill="#4ade80">✔ </text><text class="ty" x="728" y="263" fill="#4ade80" style="animation-delay:4.6s">attacks caught   63,226 / 63,854   99.02%</text></g><g class="ln" style="animation-delay:5.449999999999999s"><text x="706" y="290" fill="#fbbf24">✖ </text><text class="ty" x="728" y="290" fill="#fbbf24" style="animation-delay:5.449999999999999s">false alarms     699 of 314,259</text></g><g class="ln" style="animation-delay:6.3s"><text x="706" y="317" fill="#67e8f9">◆ </text><text class="ty" x="728" y="317" fill="#67e8f9" style="animation-delay:6.3s">ROC-AUC 0.9998   ·   test F1 0.9896</text></g>
+<rect class="cur" x="728" y="331" width="9" height="16" fill="#4ade80"/>
+<line x1="0" y1="384" x2="1280" y2="384" stroke="#22c55e" stroke-opacity=".08"/><line x1="0" y1="397" x2="1280" y2="397" stroke="#22c55e" stroke-opacity=".08"/><line x1="0" y1="410" x2="1280" y2="410" stroke="#22c55e" stroke-opacity=".08"/>
+<circle r="3" fill="#f43f5e" opacity=".9"><animateMotion dur="5s" begin="0.0s" repeatCount="indefinite" path="M-20,384 L1300,384"/></circle><circle r="2.2" fill="#22c55e" opacity=".9"><animateMotion dur="6s" begin="-0.7s" repeatCount="indefinite" path="M-20,397 L1300,397"/></circle><circle r="2.2" fill="#22c55e" opacity=".9"><animateMotion dur="7s" begin="-1.4s" repeatCount="indefinite" path="M-20,410 L1300,410"/></circle><circle r="3" fill="#22c55e" opacity=".9"><animateMotion dur="8s" begin="-2.0999999999999996s" repeatCount="indefinite" path="M-20,384 L1300,384"/></circle><circle r="2.2" fill="#22c55e" opacity=".9"><animateMotion dur="5s" begin="-2.8s" repeatCount="indefinite" path="M-20,397 L1300,397"/></circle><circle r="2.2" fill="#22c55e" opacity=".9"><animateMotion dur="6s" begin="-3.5s" repeatCount="indefinite" path="M-20,410 L1300,410"/></circle><circle r="3" fill="#f43f5e" opacity=".9"><animateMotion dur="7s" begin="-4.199999999999999s" repeatCount="indefinite" path="M-20,384 L1300,384"/></circle><circle r="2.2" fill="#22c55e" opacity=".9"><animateMotion dur="8s" begin="-4.8999999999999995s" repeatCount="indefinite" path="M-20,397 L1300,397"/></circle><circle r="2.2" fill="#22c55e" opacity=".9"><animateMotion dur="5s" begin="-5.6s" repeatCount="indefinite" path="M-20,410 L1300,410"/></circle><circle r="3" fill="#22c55e" opacity=".9"><animateMotion dur="6s" begin="-6.3s" repeatCount="indefinite" path="M-20,384 L1300,384"/></circle><circle r="2.2" fill="#22c55e" opacity=".9"><animateMotion dur="7s" begin="-7.0s" repeatCount="indefinite" path="M-20,397 L1300,397"/></circle><circle r="2.2" fill="#22c55e" opacity=".9"><animateMotion dur="8s" begin="-7.699999999999999s" repeatCount="indefinite" path="M-20,410 L1300,410"/></circle><circle r="3" fill="#f43f5e" opacity=".9"><animateMotion dur="5s" begin="-8.399999999999999s" repeatCount="indefinite" path="M-20,384 L1300,384"/></circle><circle r="2.2" fill="#22c55e" opacity=".9"><animateMotion dur="6s" begin="-9.1s" repeatCount="indefinite" path="M-20,397 L1300,397"/></circle><circle r="2.2" fill="#22c55e" opacity=".9"><animateMotion dur="7s" begin="-9.799999999999999s" repeatCount="indefinite" path="M-20,410 L1300,410"/></circle><circle r="3" fill="#22c55e" opacity=".9"><animateMotion dur="8s" begin="-10.5s" repeatCount="indefinite" path="M-20,384 L1300,384"/></circle>
+</g></svg>
